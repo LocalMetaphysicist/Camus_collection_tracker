@@ -1,0 +1,28 @@
+Log file successfully accessed. Hello World! 
+INFO: Started
+WARNING: testwarn
+ERROR: testerr
+INFO: Created/passed Collectable table.
+INFO: Created/passed Vinyl table.
+INFO: Created/passed Physical Game table.
+INFO: Created/passed Book table.
+INFO: Created/passed Warhammer table.
+INFO: Created/passed Liquor table.
+INFO: Created/passed Price History table.
+INFO: Closing Database...
+INFO: Database has been closed.
+Closing log. Bye bye!
+Log file successfully accessed. Hello World! 
+INFO: Started
+WARNING: testwarn
+ERROR: testerr
+INFO: Created/passed Collectable table.
+INFO: Created/passed Vinyl table.
+INFO: Created/passed Physical Game table.
+INFO: Created/passed Book table.
+INFO: Created/passed Warhammer table.
+INFO: Created/passed Liquor table.
+INFO: Created/passed Price History table.
+INFO: Closing Database...
+INFO: Database has been closed.
+Closing log. Bye bye!
